@@ -6,15 +6,18 @@
 
 <p align="center">Ellen Joe from Zenless Zone Zero, brought to League of Legends.</p>
 
+> [!WARNING]
+> **The Ellen Joe custom skin for Talon no longer works since Riot updated Vanguard.** The files and installation instructions are here for reference only.
+
 <p align="center">
   <a href="https://github.com/rune-gh/ellen-joe-league-skins/releases/tag/talon-v2.4.0"><img alt="Talon v2.4.0 prerelease" src="https://img.shields.io/badge/Talon-v2.4.0-crimson"></a>
-  <img alt="In-game testing pending" src="https://img.shields.io/badge/status-in--game_testing_pending-orange">
+  <img alt="No longer working" src="https://img.shields.io/badge/status-no_longer_working-red">
   <a href="https://github.com/rune-gh/ellen-joe-league-skins/actions/workflows/validate.yml"><img alt="Package validation" src="https://github.com/rune-gh/ellen-joe-league-skins/actions/workflows/validate.yml/badge.svg"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/rune-gh/ellen-joe-league-skins/releases/tag/talon-v2.4.0">Download</a> ·
-  <a href="docs/INSTALLATION.md">Installation</a> ·
+  <a href="https://github.com/rune-gh/ellen-joe-league-skins/releases/tag/talon-v2.4.0">Release files</a> ·
+  <a href="docs/INSTALLATION.md">Original installation guide</a> ·
   <a href="docs/KNOWN_ISSUES.md">Known issues</a> ·
   <a href="CREDITS.md">Credits</a>
 </p>
@@ -23,7 +26,7 @@
 
 | Champion | Version | Status | Download |
 | --- | --- | --- | --- |
-| Talon — base skin | 2.4.0 | Prerelease; in-game verification pending | [Download .fantome](https://github.com/rune-gh/ellen-joe-league-skins/releases/download/talon-v2.4.0/Ellen_Joe_Talon_V2_4.fantome) |
+| Talon — base skin | 2.4.0 | No longer works in-game | [Download .fantome](https://github.com/rune-gh/ellen-joe-league-skins/releases/download/talon-v2.4.0/Ellen_Joe_Talon_V2_4.fantome) |
 
 This repository is dedicated to **Ellen Joe custom skins for League of Legends**. Talon is the first maintained skin here. The original Ellen Joe Samira mod is credited as an input to this adaptation; it is not presented as a separately maintained release.
 
@@ -38,14 +41,9 @@ This repository is dedicated to **Ellen Joe custom skins for League of Legends**
 
 The preview above comes from the skin package. The portrait at the top is AI-generated project artwork; neither image establishes in-game compatibility.
 
-## Install
+## Installation
 
-1. Download `Ellen_Joe_Talon_V2_4.fantome` from the [v2.4 prerelease](https://github.com/rune-gh/ellen-joe-league-skins/releases/tag/talon-v2.4.0).
-2. Import it into a mod manager that supports `.fantome` packages, following the manager's instructions.
-3. Enable only one Talon skin replacement and select **base Talon** in League.
-4. Use Practice Tool for the [in-game acceptance checks](docs/KNOWN_ISSUES.md) before treating this version as verified.
-
-See [installation and troubleshooting](docs/INSTALLATION.md) for manager links and checksum verification.
+The [original installation guide](docs/INSTALLATION.md) includes instructions for verifying the package checksum. A matching checksum only confirms that the file is intact.
 
 ## Validation and compatibility
 

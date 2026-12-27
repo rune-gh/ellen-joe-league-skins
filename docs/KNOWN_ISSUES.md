@@ -1,6 +1,7 @@
 # Known issues and runtime acceptance
 
-Status: **offline validated; in-game acceptance pending**. No League patch is recorded as runtime-verified for v2.4.0.
+> [!WARNING]
+> **The Ellen Joe custom skin for Talon no longer works since Riot updated Vanguard.** The files and installation instructions are here for reference only.
 
 ## Retained limitations
 
@@ -11,7 +12,7 @@ Status: **offline validated; in-game acceptance pending**. No League patch is re
 - The inherited voice-over bank is absent. Existing reports describe retained unused/dead resources.
 - Nearest-vertex clearance checks are not proofs of triangle-level nonintersection.
 
-## In-game acceptance checklist
+## Original in-game acceptance checklist
 
 Test the exact package whose checksum is recorded in `skins/talon/2.4.0/SHA256SUMS`. Report the League patch, manager version, and result for each item:
 
